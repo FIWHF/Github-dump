@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Compounding Interest</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Kyle Enorio">
+    </head>
+    <body>
+        <h1>Compunding Interest Calculator</h1>
+        <img src="image.gif" height="100px" width="200px">
+        <br><br>
+
+        <form>
+            <label>Principal amount:</label>
+            <input type="text" id="inp-principal">
+            <br>
+
+            <label>Rate:</label>
+            <input type="text" id="inp-rate">
+            <br>
+
+            <label>Number of times compounded per year:</label>
+            <input type="text" id="inp-compounded">
+            <br>
+
+            <label>Number of years:</label>
+            <input type="text" id="inp-years">
+            <br><br>
+
+            <button type="button" onclick="onBtnInterestClicked()"> Calculate compounding interest </button>
+        </form>
+        
+        <p id="result"></p>
+        
+        <script src="script.js"></script>
+    </body>
+</html>

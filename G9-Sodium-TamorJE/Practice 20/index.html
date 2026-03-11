@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Webpage</title>
+
+    <meta charset="UTF-8">
+    <meta name="author" content="Joseph Emmanuel U. Tamor, 9-Sodium">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <form name="SUFS" action="page1.html" onsubmit="return validateFormPls();">
+        <Label> Username: </Label>
+        <input type="text" name="InputUser" id="InputUser" required>
+
+        <br><br>
+
+        <label> Password: </label>
+        <input type="password" name="InputPassword" id="InputPassword" required minlength="8">
+
+        <br><br>
+
+        <label for="Birthday"> Birthday </label>
+        <input type="date" name="InputBD" min="2000-01-01" max="2016-12-31" id="InputBD">
+
+        <br><br>
+
+        <div>
+            <input type="radio" value="male" name="sex" id="male" required>
+            <label for="male"> Male </label>
+            <br>
+            <input type="radio" value="female" name="sex" id="female" required>
+            <label for="female"> Female </label>
+            <br>
+            <input type="radio" value="other" name="sex" id="other" required>
+            <label for="other"> Prefer not to say </label>
+        </div>
+        
+        <br><br>
+
+        <label> Favorite Color </label>
+        <input type="color" name="FC" id="FC">
+
+        <br><br>
+
+        <button type="submit"> Enter </button>
+        <button type="reset"> Reset </button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

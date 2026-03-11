@@ -1,0 +1,34 @@
+body {
+    background-color: rgb(46, 46, 46);
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color: red;
+    text-shadow: 5px 10px 20px red;
+}
+
+div {
+    width: 700px;
+    background-color: black;
+    padding: 10px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+div p {
+    text-align: justify;
+    font-size: 20px;
+}
+span {
+    color: blue;
+}
+
+#hello{
+    color: red;
+}

@@ -1,0 +1,24 @@
+.logo {
+	background: url('icons (1).png') no-repeat -105px 0;
+	width: 100px;
+	height: 100px;
+}
+
+
+.logo:hover {
+	background: url('icons (1).png') no-repeat -105px -110px;
+	width: 100px;
+	height: 100px;
+}
+
+.logoimg img {
+    opacity: 0;
+    height: 100px;
+    width: 100px;
+}
+
+.logoimg img:hover {
+    opacity: 1;
+    height: 100px;
+    width: 100px;
+}
