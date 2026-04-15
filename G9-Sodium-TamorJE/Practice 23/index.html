@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title>My First Webpage</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Joseph Emmanuel U. Tamor, 9-Sodium">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form name="groForm">
+            <Label for="groceryItem"> Grocery Item: </Label>
+            <input type="text" name="groceryItem" id="groceryItem">
+
+            <br><br>
+
+            <Label for="price"> Price: </Label>
+            <input type="number" name="price" id="price">
+
+            <br><br>
+
+            <button type="button" id="addItem" onclick="addItem()"> Add item </button>
+            <button type="button" id="printGrocery" onclick="printGrocery()"> Print Grocery List </button>
+            <button type="button" id="saveGrocery" onclick=""> Save Grocery</button>
+        </form>
+
+        <script src="grocery.js"></script>
+        </body>
+    </html>
+                     
